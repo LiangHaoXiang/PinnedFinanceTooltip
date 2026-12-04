@@ -16,7 +16,7 @@ The vanilla money tooltip only shows while you hover the money balance. This mod
 
 **Localization**: every label in the panel comes from the game's own localization entries, so the panel automatically matches your game language (English, Chinese, German, French, Spanish, Russian, Japanese, Korean and more).
 
-Made for game version 1.6.*.
+Made for game version 1.7.* (works with 1.6.* as well).
 
 ---
 
@@ -29,7 +29,7 @@ Made for game version 1.6.*.
 
 **语言支持**：面板所有文字均取自游戏自带本地化词条，自动跟随游戏语言显示（英语、简繁中文、德语、法语、西班牙语、俄语、日语、韩语等）。
 
-适配游戏版本 1.6.*。
+适配游戏版本 1.7.*（兼容 1.6.*）。
   </LongDescription>
   <ModVersion Value="1.0.3" />
   <ChangeLog>
@@ -40,7 +40,7 @@ Maintenance release with no visible changes.
 
 维护性更新，界面无可见变化。面板只在真正显示的值变化时重绘（即使游戏重复下发相同的预算分类），大城市下进一步减轻界面负担；内部清理：移除无用代码路径、失效的构建脚本与一条会误报的发布提示。
   </ChangeLog>
-  <GameVersion Value="1.6.*" />
+  <GameVersion Value="1.7.*" />
   <Tag Value="Code Mod" />
   <Thumbnail Value="publish\Thumbnail.png" />
   <Screenshot Value="publish\tips_english.png" />
