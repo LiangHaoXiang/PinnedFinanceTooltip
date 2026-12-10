@@ -17,15 +17,15 @@
 ## 开发环境
 
 - Node.js ≥ 20（本机通过 fnm 安装亦可）
-- 依赖通过上级目录的 npm workspace 统一安装（`CitesSkylines2Mods/package.json`），本项目内无 node_modules
+- 依赖通过上级目录的 npm workspace 统一安装（工作区根在 `CitesSkylines2Mods/npm/`，`package.json` 在那里），本项目内无 node_modules
 
 ## 构建
 
 ```bash
-# 在 CitesSkylines2Mods 根目录首次安装依赖（workspace 共用）
-npm install
+# 首次安装依赖：在 CitesSkylines2Mods/npm 目录执行（workspace 共用）
+cd CitesSkylines2Mods/npm && npm install
 
-# 构建并自动部署到本地 Mods 目录（在项目目录执行）
+# 构建并自动部署到本地 Mods 目录（在本项目目录执行）
 # Windows (Git Bash / PowerShell)：
 CSII_USERDATAPATH="C:/Users/<用户名>/AppData/LocalLow/Colossal Order/Cities Skylines II" npm run build
 ```
@@ -39,6 +39,7 @@ CSII_USERDATAPATH="C:/Users/<用户名>/AppData/LocalLow/Colossal Order/Cities S
 
 ```bash
 # 离线回归（150ms 聚合刷新 / 行预算与「+N」/ 脏数据兜底），不需要进游戏
+# 在 CitesSkylines2Mods/npm 目录执行 -w 形式，或直接在本项目目录执行 npm test
 npm test -w PinnedFinanceTooltip
 # 类型检查（在 PinnedFinanceTooltip 目录）
 npx tsc --noEmit -p tsconfig.json
